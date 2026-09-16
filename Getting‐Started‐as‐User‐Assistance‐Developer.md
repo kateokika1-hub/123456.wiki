@@ -48,3 +48,8 @@ _In this section provide a brief summary of the reference information plan to pr
 _Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
 
 [kateokika1@gmail.com](mailto:kateokika1@gmail.com)
+<div align="left">
+         <a href="https://www.youtube.com/watch?v=gFXE9n7hrOI">
+                  <img src="https://img.youtube.com/vi/gFXE9n7hrOI/0.jpg" style="width:100%;">
+         </a>
+</div>
